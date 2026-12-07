@@ -1,0 +1,15 @@
+Subject: Java developers on bench for your {keyword} requirement
+
+Hi {recruiter_name},
+
+I came across your post about the {keyword} requirement. We have Java
+developers on our bench who are ready to start on a C2C basis.
+
+- 5+ years of Java, Spring Boot and microservices experience
+- Comfortable working US hours
+- Resumes and rate details available on request
+
+Happy to share the current hotlist if that helps.
+
+Thanks,
+{sender_name}
